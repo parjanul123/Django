@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+
+{% block title %} Create a new employee {% endblock %}
+
+{% block content %}
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-6 offset-md-3">
+                <br><br>
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="text-center">Create a new employee</h3>
+                        <p class="text-center">Current datetime: {{ current_datetime|date:"d-m-Y H:i:s" }}</p>
+                    </div>
+                    <form method="POST">
+                        {% csrf_token %}
+                        <div class="card-body">
+                             {{ form }}
+                        </div>
+                        <div class="card-footer text-center">
+                            <button type='submit' class="btn btn-success">Save</button>
+                        </div>
+                    </form>
+
+                </div>
+                <br>
+                <h1>List of employees</h1>
+                <table class="table table-primary">
+                    <thead>
+                        <tr>
+                            <th>First name</th>
+                            <th>Last name</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    {% for employee in active_employees %}
+                        <tr>
+                            <td>{{ employee.first_name }}</td>
+                            <td>{{ employee.last_name }}</td>
+                        </tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+
+            </div>
+        </div>
+    </div>
+
+{% endblock %}

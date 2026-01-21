@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+{% extends "base.html" %}
+{% block title %}IT INNOVATIONS{% endblock %}
+{% block content %}
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>IT INNOVATIONS</title>
+    </head>
+    <body>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Impact</th>
+                </tr>
+            </thead>
+            <tbody>
+               {% for innovo in innovations %}
+                    <tr>
+                        <td>{{ innovo.name }}</td>
+                        <td>{{ innovo.impact }}</td>
+                    </tr>
+               {% endfor %}
+            </tbody>
+
+        </table>
+        <a href="{% url 'langue' %}">Top Progrmaing Languages</a>
+    </body>
+{%endblock %}
+</html>

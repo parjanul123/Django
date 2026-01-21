@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+{% extends "base.html" %}
+{% block title %}Top_Progrmaing Language{% endblock %}
+{% block content %}
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Top_Progrmaing Language</title>
+    </head>
+    <body>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                </tr>
+            </thead>
+            <tbody>
+               {% for langue in languages %}
+                    <tr>
+                        <td>{{langue.name}}</td>
+                    </tr>
+               {% endfor %}
+            </tbody>
+
+        </table>
+        <a href="{% url 'innovo' %}">Innovo</a>
+    </body>
+{% endblock %}
+</html>

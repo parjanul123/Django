@@ -1,0 +1,135 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<div class="container">
+
+    <div class="text-center mb-5">
+        <span class="badge bg-primary-subtle text-primary mb-3">
+            Internal Application
+        </span>
+        <h1 class="display-5 fw-bold mt-2">Employee Management System</h1>
+        <p class="fs-5 text-body-secondary mt-3">
+            A centralized internal platform for managing employees, managers,
+            and organizational structures with clarity and consistency.
+        </p>
+    </div>
+
+    <div class="row text-center mb-5">
+        <div class="col-md-4">
+            <div class="p-4 rounded-3 bg-light h-100 shadow-sm">
+                <h2 class="fw-bold text-primary">Employees</h2>
+                <p class="text-body-secondary mt-2 mb-0">
+                    Centralized employee records with structured and consistent data.
+                </p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-4 rounded-3 bg-light h-100 shadow-sm">
+                <h2 class="fw-bold text-primary">Managers</h2>
+                <p class="text-body-secondary mt-2 mb-0">
+                    Clear ownership, reporting lines, and responsibility tracking.
+                </p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-4 rounded-3 bg-light h-100 shadow-sm">
+                <h2 class="fw-bold text-primary">Internal Tools</h2>
+                <p class="text-body-secondary mt-2 mb-0">
+                    Supporting departments, reports, and internal processes.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4 mb-5">
+
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                    <span class="badge bg-success-subtle text-success mb-2">
+                        Core Module
+                    </span>
+                    <h4 class="card-title mt-2">Employee Records</h4>
+                    <p class="text-body-secondary">
+                        Maintain detailed employee profiles including job roles,
+                        departments, and employment status. The system ensures
+                        consistency across all internal records.
+                    </p>
+                    <ul class="text-body-secondary mb-0">
+                        <li>Personal and job-related information</li>
+                        <li>Status and role tracking</li>
+                        <li>Internal notes and references</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                    <span class="badge bg-warning-subtle text-warning mb-2">
+                        Organizational
+                    </span>
+                    <h4 class="card-title mt-2">Management Structure</h4>
+                    <p class="text-body-secondary">
+                        Define management responsibilities and relationships
+                        to reflect the organizational hierarchy accurately.
+                    </p>
+                    <ul class="text-body-secondary mb-0">
+                        <li>Manager-to-employee relationships</li>
+                        <li>Department ownership</li>
+                        <li>Clear accountability</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="row mb-5">
+        <div class="col-md-12">
+            <div class="p-4 rounded-3 bg-primary-subtle text-center">
+                <h4 class="fw-bold text-primary mb-2">Designed for Internal Use</h4>
+                <p class="text-body-secondary mb-0">
+                    This system is built to support internal workflows,
+                    improve data accuracy, and provide a single source of truth
+                    for employee-related information.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4 mb-5">
+        <div class="col-md-6">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Data Consistency</h5>
+                    <p class="text-body-secondary mb-0">
+                        Structured data models ensure that employee and manager
+                        information remains accurate and reliable across the system.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Access Control</h5>
+                    <p class="text-body-secondary mb-0">
+                        Role-based access ensures that users can only view
+                        and manage data relevant to their responsibilities.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center text-body-secondary">
+        <small>© {{ year|default:2026 }} Employee Management System</small>
+    </div>
+    <img src="{% static 'images/OIP.jpg' %}" alt="Imagine">
+</div>
+{% endblock %}
